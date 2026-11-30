@@ -1,5 +1,5 @@
 :: ================================================================
-:: UltraMPV Portable Updater Script v2.0.0 - BEST Real Human 4K/60
+:: UltraMPV Portable Updater Script v2.33.0 - BEST Real Human 4K/60
 :: Author: Trevor Morin | Superklok Labs ➔ superklok.com
 :: ================================================================
 

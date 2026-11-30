@@ -1,0 +1,51 @@
+UltraMPV
+|   CONTENTS.txt
+|   FUNDING.yml
+|   LICENSE
+|   README.md
+|   THIRD-PARTY-LICENSES.md
+|   
++---Promo
+|       UltraMPV Cover.png
+|       
++---Screenshots
+|       cmd.png
+|       edit.png
+|       env.png
+|       folder.png
+|       log.png
+|       mpv.png
+|       new.png
+|       path.png
+|       player.png
+|       portable.png
+|       prompt.png
+|       register.png
+|       registered.png
+|       save.png
+|       search.png
+|       stream.png
+|       streaming.png
+|       terminal.png
+|       UltraMPV.png
+|       updated.png
+|       updater.png
+|       updating.png
+|       
+\---UltraMPV-Portable
+    |   ultrampv-updater.bat
+    |   ultrampv-updater.ps1
+    |   
+    \---portable_config
+        |   input.conf
+        |   mpv.conf
+        |   
+        +---scripts
+        |       clip.lua
+        |       
+        \---shaders
+                adaptive-sharpen.glsl
+                CfL_Prediction.glsl
+                SSimDownscaler.glsl
+                SSimSuperRes.glsl
+                

@@ -1,11 +1,11 @@
-# 💥 UltraMPV v2.0.0 💥
+# 💥 UltraMPV v2.33.0 💥
 
 <br />
 
 ## The BEST realistic 4K video playback experience in the world!
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/UltraMPV.png" />
+  <img src="Screenshots/UltraMPV.png" />
 </div>
 
 <br />
@@ -16,9 +16,9 @@
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/cmd.png" style="margin-right: 15px; width: 40%;"/>
+  <img src="Screenshots/cmd.png" style="margin-right: 15px; width: 40%;"/>
   <span>➡️</span>
-  <img src="Promo/prompt.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/prompt.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
 ### 1. Browse to the location on your PC where you would like the 100% self-contained fully portable UltraMPV installation to live. Open a Command Prompt inside that folder by clicking in the **Address Bar** at the top, typing `cmd`, and pressing Enter. This will open a Command Prompt terminal directly inside your desired installation folder.
@@ -26,9 +26,9 @@
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/terminal.png" style="margin-right: 15px; width: 40%;"/>
+  <img src="Screenshots/terminal.png" style="margin-right: 15px; width: 40%;"/>
   <span>➡️</span>
-  <img src="Promo/folder.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/folder.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
 ### 2. Download UltraMPV from the [OFFICIAL GitHub repository](https://github.com/Superklok/UltraMPV) by entering the following code into the Command Prompt terminal to download the latest version of UltraMPV:
@@ -40,19 +40,19 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/updater.png" style="margin-right: 15px; width: 40%;"/>
+  <img src="Screenshots/updater.png" style="margin-right: 15px; width: 40%;"/>
   <span>➡️</span>
-  <img src="Promo/updating.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/updating.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
-### 3. Once the GitHub command is finished running, an `UltraMPV\` folder will appear in your installation directory. Open the `UltraMPV\UltraMPV` folder, right-click the fully automated `ultrampv-updater.bat` file, and run as administrator to run the UltraMPV installer/updater.
+### 3. Once the GitHub command is finished running, an `UltraMPV\` folder will appear in your installation directory. Open the `UltraMPV\UltraMPV-Portable` folder, right-click the fully automated `ultrampv-updater.bat` file, and run as administrator to run the UltraMPV installer/updater.
 
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/updated.png" style="margin-right: 15px; width: 40%;"/>
+  <img src="Screenshots/updated.png" style="margin-right: 15px; width: 40%;"/>
   <span>➡️</span>
-  <img src="Promo/portable.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/portable.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
 ### 4. The terminal will automatically run through all the necessary UltraMPV installation steps, then it will close on its own once everything is correctly installed/updated.
@@ -60,9 +60,9 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/register.png" style="margin-right: 15px; width: 40%;"/>
+  <img src="Screenshots/register.png" style="margin-right: 15px; width: 40%;"/>
   <span>➡️</span>
-  <img src="Promo/registered.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/registered.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
 ### 5. Locate and right-click the `mpv-register.bat` file then run as administrator so that Windows adds MPV Player to the context menu when you're playing media files on your computer. 
@@ -72,9 +72,9 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/mpv.png" style="margin-right: 15px; width: 40%;"/>
+  <img src="Screenshots/mpv.png" style="margin-right: 15px; width: 40%;"/>
   <span>➡️</span>
-  <img src="Promo/player.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/player.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
 ### 6. Double-click `mpv.exe` to open the MPV player. The player should open and stay open with a black screen. This indicates you have installed the proper build of MPV Player for your system.
@@ -82,7 +82,7 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/log.png" />
+  <img src="Screenshots/log.png" />
 </div>
 
 ### 7. Open a video file with MPV Player by double-clicking the video, dragging the file on top of an opened MPV Player window, or by using the `mpv` command in the terminal along with the video URL (for example, `mpv "https://www.youtube.com/watch?v=6cG6HLHDzhI"`). Once the video is playing, press the backtick key (`` ` ``) to open the MPV Player terminal log, then make sure there are no red or yellow errors during playback.
@@ -106,15 +106,15 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: left;">
-  <img src="Promo/path.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/path.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
-### 1. Copy the absolute path to your `UltraMPV/` root folder where mpv.exe resides (for example, `C:\Folder\UltraMPV\UltraMPV`).
+### 1. Copy the absolute path to your `UltraMPV/` root folder where mpv.exe resides (for example, `C:\Folder\UltraMPV\UltraMPV-Portable`).
 
 <br />
 
 <div style="display: flex; align-items: center; justify-content: left;">
-  <img src="Promo/search.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/search.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
 ### 2. Press the `Windows Key`, type `environment variables`, and press `Enter`.
@@ -122,7 +122,7 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: left;">
-  <img src="Promo/env.png" style="margin-left: 15px; width: 38%;"/>
+  <img src="Screenshots/env.png" style="margin-left: 15px; width: 38%;"/>
 </div>
 
 ### 3. Click `Environment Variables...` at the bottom right.
@@ -130,7 +130,7 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: left;">
-  <img src="Promo/edit.png" style="margin-left: 15px; width: 38%;"/>
+  <img src="Screenshots/edit.png" style="margin-left: 15px; width: 38%;"/>
 </div>
 
 ### 4. Under `User variables` (top box), select `Path` and click `Edit...`.
@@ -138,9 +138,9 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/new.png" style="margin-right: 15px; width: 40%;"/>
+  <img src="Screenshots/new.png" style="margin-right: 15px; width: 40%;"/>
   <span>➡️</span>
-  <img src="Promo/save.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/save.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
 ### 5. Click `New`, paste your UltraMPV folder path, and click `OK` to save.
@@ -148,9 +148,9 @@ gh repo clone Superklok/UltraMPV
 <br />
 
 <div style="display: flex; align-items: center; justify-content: center;">
-  <img src="Promo/stream.png" style="margin-right: 15px; width: 40%;"/>
+  <img src="Screenshots/stream.png" style="margin-right: 15px; width: 40%;"/>
   <span>➡️</span>
-  <img src="Promo/streaming.png" style="margin-left: 15px; width: 40%;"/>
+  <img src="Screenshots/streaming.png" style="margin-left: 15px; width: 40%;"/>
 </div>
 
 ### You can now open a fresh terminal anywhere on your computer and type `mpv "https://www.youtube.com/watch?v=6cG6HLHDzhI"` or `mpv video.mp4` to stream or play local files instantly!
@@ -265,7 +265,7 @@ However, if you are viewing HDR content on a standard dynamic range display (SDR
 For this build to initialize without fatal errors, you must download the necessary assets and place them directly in the root of your local configuration directory. Do not use nested subfolders. Ensure your directory structure is organized precisely as follows:
 
 ```text
-📁 UltraMPV/                   (Main Application Root Folder)
+📁 UltraMPV-Portable/          (Main Application Root Folder)
   ├── 📄 mpv.exe               (Automatically Deployed Via Updater)
   ├── 📄 ffmpeg.exe            (Automatically Deployed Via Updater)
   ├── 📄 yt-dlp.exe            (Automatically Deployed Via Updater)
@@ -279,7 +279,7 @@ For this build to initialize without fatal errors, you must download the necessa
         ├── 📁 screenshots/    (Auto-Generated Pixel-Perfect PNG Renders)
         ├── 📁 clips/          (Auto-Generated Lossless MP4 Video Clips)
         ├── 📁 scripts/
-        │     └── 📄 clip.lua  (UltraMPV Clipping Script)
+        │     └── 📄 clip.lua  (UltraMPV Intelligent Clipping Script)
         └── 📁 shaders/        (Advanced GLSL Real-Time Upscaling Shaders)
               ├── 📄 CfL_Prediction.glsl
               ├── 📄 SSimSuperRes.glsl
